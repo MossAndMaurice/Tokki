@@ -1,5 +1,19 @@
 # Release notes · 更新日志
 
+## Windows 1.14.0.12 — 2026-12-14
+
+### 中文
+
+- 使用新版 Codex 时，请先完全退出 Codex，再右击 Tokki 托盘图标，选择「启动 Codex 并启用自动唤醒」。每次启动新版 Codex 都需使用此入口。普通启动时若没有可核验的通道，仅显示只读活动。
+- 支持识别新版通道上的特定订阅账号断网错误。发送前复核原进程、原会话、失败任务和待处理输入。遇到新输入或排队消息会停止本次发送，结果未知时不会重发。
+- 已用隔离会话、模拟额度和本地服务验证订阅断网及 API 503 恢复。真实账号自然中断仍待验证。
+
+### English
+
+- Quit Codex completely, then right-click the Tokki tray icon and choose **Launch Codex with automatic wake-up**. Use this entry each time you start the new Codex desktop app. Without a verified connection, Tokki can only show recent activity.
+- Detect a specific subscription disconnect on the new connection. Tokki checks the original process, chat, failed turn and pending input before sending. New input or queued messages stop the attempt. An unknown delivery outcome never triggers a resend.
+- Isolated tests with simulated quota and a local service verified recovery from subscription disconnects and API 503 errors. Natural interruptions on live accounts still await validation.
+
 ## macOS 1.14.0.2 — 2026-11-27
 
 ### 中文
